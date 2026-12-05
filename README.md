@@ -1,37 +1,33 @@
-\<h1 align="center">Maksim Golyadkin\</h1>
+# Maksim Golyadkin
 
-\<p align="center">
-&#x20;   Java Backend Developer · Computer Science Student
-\</p>
+Java Backend Developer in training | Computer Science Student
 
----
+## About me
 
-### About me
+Computer science student passionate about backend development,
+software architecture and Linux.
 
-Computer science student focused on Java backend development, software architecture and clean code.
+Currently focused on the Java ecosystem.
 
-Currently improving my skills in Java, Spring Boot and database systems.
+## Languages
 
-### Technologies
+![Languages](https://skillicons.dev/icons?i=java,python,cs&theme=dark)
 
-\<p align="left">     \<img src="[https://skillicons.dev/icons?i=java,python,cs,git,linux,ubuntu,vscode&theme=light](https://skillicons.dev/icons?i=java,python,cs,git,linux,ubuntu,vscode\&theme=light)" /> \</p>
+## Technologies
 
-### Currently learning
+![Technologies](https://skillicons.dev/icons?i=git,linux,ubuntu,vscode&theme=dark)
 
-\<p align="left">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=spring,postgres,docker,maven,hibernate&theme=light](https://skillicons.dev/icons?i=spring,postgres,docker,maven,hibernate\&theme=light)" />
-\</p>
+## Currently learning
 
-### Interests
+![Learning](https://skillicons.dev/icons?i=spring,hibernate,postgres,maven,docker&theme=dark)
+
+## Areas of interest
 
 - Backend Development
 - Software Architecture
-- Algorithms and Data Structures
-- Linux and Open Source
 - Distributed Systems
+- Open Source
 
 ---
 
-\<p align="center">
-&#x20;   \<i>Simplicity. Reliability. Continuous improvement.\</i>
-\</p>
+*Write code. Understand systems. Build better software.*
